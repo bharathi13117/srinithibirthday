@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Princess Birthday Celebration ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="slideshow-container" id="slideshow">
+        <!-- Slide 1: Welcome -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content welcome-slide">
+                <div class="sparkle"></div>
+                <h1 class="slide-title">Happy Birthday</h1>
+                <h2 class="slide-subtitle">My Beautiful Princess</h2>
+               
+            </div>
+        </div>
+
+        <!-- Slide 2: Name Reveal -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content portrait-slide">
+                <img src="images/photo1.jpeg" alt="Portrait" class="portrait-img">
+                <div class="name-reveal">
+                    <h1 class="name">Srinithi</h1>
+                    <p class="tagline">18 Years of Pure Magic ✨</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Birthday Stats -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content stats-slide">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="18">0</div>
+                    <div class="stat-label">Today</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="365">0</div>
+                    <div class="stat-label">Days of Awesomeness</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="∞">∞</div>
+                    <div class="stat-label">More to Come</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Photo Memory 1 -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content photo-memory">
+                <img src="images/photo2.jpeg" alt="Memory 1" class="memory-img">
+                <div class="memory-text">
+                    <h3>💖 Cherished Memory</h3>
+                    <p>Every moment with you is a treasure!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Love Message -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content love-message">
+                <div class="love-heart">💕</div>
+                <h2 class="love-title">You Are Loved</h2>
+                <p class="love-quote">"A girl should be like a butterfly. Pretty to see, hard to catch."</p>
+                <div class="signature">- Your Secret Admirer 💌</div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Photo Memory 2 -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content photo-memory">
+                <img src="images/photo3.jpeg" alt="Memory 2" class="memory-img">
+                <div class="memory-text">
+                    <h3>🌟 Shining Moment</h3>
+                    <p>Your smile lights up our world!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Wishes Collage -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content wishes-collage">
+                <h2>Wishes for You</h2>
+                <div class="wishes-grid">
+                    <div class="wish-item">Health & Happiness</div>
+                    <div class="wish-item">Endless Love</div>
+                    <div class="wish-item">Big Dreams</div>
+                    <div class="wish-item">Success Always</div>
+                    <div class="wish-item">Joy Forever</div>
+                    <div class="wish-item">Magic Moments</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Photo Memory 3 -->
+        <div class="slide" data-slide="8">
+            <div class="slide-content photo-memory">
+                <img src="images/photo4.jpeg" alt="Memory 3" class="memory-img">
+                <div class="memory-text">
+                    <h3>🎂 Birthday Star</h3>
+                    <p>Today's your day to shine brightest!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Future Vision -->
+        <div class="slide" data-slide="9">
+            <div class="slide-content future-vision">
+                <h2>Your Bright Future</h2>
+                <div class="future-cards">
+                    <div class="future-card">
+                        <i class="fas fa-star"></i>
+                        <p>Reach for the stars</p>
+                    </div>
+                    <div class="future-card">
+                        <i class="fas fa-heart"></i>
+                        <p>Love without limits</p>
+                    </div>
+                    <div class="future-card">
+                        <i class="fas fa-rocket"></i>
+                        <p>Launch your dreams</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Grand Finale -->
+        <div class="slide" data-slide="10">
+            <div class="slide-content finale">
+                <div class="fireworks">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <h1 class="finale-title">Happy Birthday srinithi!</h1>
+                <p class="finale-message">The world is better because you're in it 💖</p>
+                <div class="cta-buttons">
+                    <button class="restart-btn">🔄 Replay</button>
+                    <button class="share-btn">📱 Share Love</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Controls -->
+        <div class="pro-controls">
+            <div class="slide-indicator">
+                <span class="indicator active" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+                <span class="indicator" data-slide="4"></span>
+                <span class="indicator" data-slide="5"></span>
+                <span class="indicator" data-slide="6"></span>
+                <span class="indicator" data-slide="7"></span>
+                <span class="indicator" data-slide="8"></span>
+                <span class="indicator" data-slide="9"></span>
+                <span class="indicator" data-slide="10"></span>
+            </div>
+            <div class="nav-buttons">
+                <button id="prevBtn" class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+                <button id="playPauseBtn" class="play-pause-btn"><i class="fas fa-pause"></i></button>
+                <button id="nextBtn" class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Progress Timeline -->
+        <div class="progress-timeline">
+            <div class="progress-fill"></div>
+        </div>
+
+        <!-- Premium Music Player -->
+        <div class="music-player pro-music">
+            <audio id="bgMusic" loop preload="auto">
+                <source src="music/nastelbom-happy-birthday-495860.mp3" type="audio/mpeg">
+                
+            </audio>
+            <button id="musicToggle" class="music-toggle">
+                <i class="fas fa-music"></i>
+            </button>
+            <div class="volume-control">
+                <input type="range" id="volumeSlider" min="0" max="100" value="30">
+            </div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div class="loading-screen">
+            <div class="loader">
+                <i class="fas fa-birthday-cake"></i>
+                <p>Preparing Birthday Magic...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
